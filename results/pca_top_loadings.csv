@@ -1,0 +1,57 @@
+component,rank,feature,label,loading
+PC1,1,p24,Hours worked last week,0.414758776403543
+PC1,2,p51a,Primary job hours,0.409170618289064
+PC1,3,ingrl,Labor income,0.392503702912516
+PC1,4,p47b,People working at establishment,0.270488251167279
+PC2,1,p51b,Secondary job hours,0.534370156513034
+PC2,2,p56b,People working at secondary job establishment,0.486631643770957
+PC2,3,p69,Secondary employment income,0.451908941168606
+PC2,4,p70b,Secondary employment in-kind payments,0.359614109531779
+PC3,1,p66,Employee or domestic worker income,0.487927060400904
+PC3,2,p65,Business operating expenses,-0.452638322062297
+PC3,3,p63,Employer or self-employed income,-0.448580339699316
+PC3,4,p68b,Employee in-kind income,0.373349532845114
+PC4,1,p39,Weeks without work,0.694567739943728
+PC4,2,p33,Weeks spent searching for work,0.692910165153889
+PC4,3,p73b,Gifts or donations received,0.121835180959513
+PC4,4,p66,Employee or domestic worker income,0.0768980985666309
+PC5,1,p45,Years worked,0.462835493322009
+PC5,2,ingpc,Household per capita income,-0.397275081806477
+PC5,3,p64b,Value of goods withdrawn from business,0.32790917580925
+PC5,4,p65,Business operating expenses,-0.308085965304384
+PC6,1,ingpc,Household per capita income,0.526452831546918
+PC6,2,p73b,Gifts or donations received,0.521465418639245
+PC6,3,p76,Human Development Bonus amount,0.429352332134916
+PC6,4,p72b,Retirement or pension income,0.350483553353953
+PC7,1,p72b,Retirement or pension income,0.658753846972865
+PC7,2,p76,Human Development Bonus amount,-0.420140555189388
+PC7,3,p67,Employee deductions,0.335103368649557
+PC7,4,p73b,Gifts or donations received,-0.296602583930901
+PC8,1,p78,Disability Bonus amount,0.610687201029847
+PC8,2,p74b,Income received from abroad,-0.375241232939567
+PC8,3,p76,Human Development Bonus amount,0.334185689493921
+PC8,4,p67,Employee deductions,0.326293496457865
+PC9,1,p71b,Capital transaction income,0.746160979108487
+PC9,2,p51c,Other job hours,0.351155300241237
+PC9,3,p74b,Income received from abroad,-0.275012027959838
+PC9,4,p78,Disability Bonus amount,0.271061421416666
+PC10,1,p74b,Income received from abroad,0.658279974486152
+PC10,2,p51c,Other job hours,0.422393076620751
+PC10,3,p78,Disability Bonus amount,0.379379506506259
+PC10,4,p71b,Capital transaction income,-0.300841269541531
+PC11,1,p71b,Capital transaction income,0.452520523628734
+PC11,2,p74b,Income received from abroad,0.435281621732247
+PC11,3,p51c,Other job hours,-0.39545028783489
+PC11,4,p72b,Retirement or pension income,-0.388057680539326
+PC12,1,p51c,Other job hours,0.650261569000416
+PC12,2,p78,Disability Bonus amount,-0.461126655259121
+PC12,3,p67,Employee deductions,0.3079818193487
+PC12,4,p29,Hours available for work per week,-0.25104906598385
+PC13,1,p73b,Gifts or donations received,0.624276971545125
+PC13,2,p67,Employee deductions,0.466549972379206
+PC13,3,p76,Human Development Bonus amount,-0.3751997243339
+PC13,4,p68b,Employee in-kind income,-0.256722754179023
+PC14,1,p29,Hours available for work per week,0.490400832957313
+PC14,2,p67,Employee deductions,0.351775804627585
+PC14,3,p68b,Employee in-kind income,-0.34871182007055
+PC14,4,p72b,Retirement or pension income,0.347000925495026

@@ -1,0 +1,27 @@
+feature,label,records,blank_raw,observed_zero,coded_nonresponse_999999,other_documented_nonresponse,labor_income_loss_code,confirmed_skip_to_zero,assumed_skip_to_zero,expected_but_blank,median_imputed,median_replacement,missing_after_preparation
+p24,Hours worked last week,57726,35282,0,0,0,0,0,35282,0,0,24,0
+p29,Hours available for work per week,57726,49883,0,0,0,0,0,49883,0,0,20,0
+p33,Weeks spent searching for work,57726,56003,0,0,0,0,0,56003,0,0,8,0
+p39,Weeks without work,57726,56379,0,0,0,0,0,56379,0,0,8,0
+p45,Years worked,57726,35282,1588,0,0,0,0,35282,0,0,10,0
+p47b,People working at establishment,57726,35492,0,0,0,0,0,35492,0,0,2,0
+p51a,Primary job hours,57726,35282,0,0,0,0,0,35282,0,0,24,0
+p51b,Secondary job hours,57726,55818,0,0,0,0,20536,35282,0,0,10,0
+p51c,Other job hours,57726,55818,1833,0,0,0,0,55818,0,0,0,0
+p56b,People working at secondary job establishment,57726,55820,0,0,0,0,0,55820,0,0,2,0
+p63,Employer or self-employed income,57726,47759,2190,31,0,0,0,47759,0,31,100,0
+p64b,Value of goods withdrawn from business,57726,52223,1,4,0,0,4464,47759,0,4,30,0
+p65,Business operating expenses,57726,47759,3150,31,0,0,0,47759,0,31,20,0
+p66,Employee or domestic worker income,57726,52150,443,20,0,0,0,52150,0,20,150,0
+p67,Employee deductions,57726,52150,5373,21,0,0,0,52150,0,21,0,0
+p68b,Employee in-kind income,57726,55990,1,5,0,0,3840,52150,0,5,30,0
+p69,Secondary employment income,57726,56419,387,5,0,0,0,56419,0,5,40,0
+p70b,Secondary employment in-kind payments,57726,57130,0,2,0,0,711,56419,0,2,20,0
+p71b,Capital transaction income,57726,57597,0,0,0,0,52394,5203,0,0,100,0
+p72b,Retirement or pension income,57726,56564,1,15,0,0,51361,5203,0,15,116,0
+p73b,Gifts or donations received,57726,39374,0,0,0,0,34171,5203,0,0,7,0
+p74b,Income received from abroad,57726,57567,0,0,0,0,52364,5203,0,0,100,0
+p76,Human Development Bonus amount,57726,52426,2,0,0,0,47223,5203,0,0,55,0
+p78,Disability Bonus amount,57726,57340,0,0,0,0,52137,5203,0,0,240,0
+ingrl,Labor income,57726,41966,738,51,0,414,0,40953,1013,1064,122,0
+ingpc,Household per capita income,57726,0,0,0,0,0,0,0,0,0,61.5555555555556,0

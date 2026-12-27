@@ -1,0 +1,9 @@
+stage,count
+input_person_records,341394
+classified_not_poor,281770
+classified_poor,57726
+classification_missing,1898
+input_distinct_household_ids,105775
+poor_distinct_household_ids,14090
+excluded_top_mahalanobis_tail,578
+modeled_person_records,57148

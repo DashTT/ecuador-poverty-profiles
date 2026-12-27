@@ -1,0 +1,15 @@
+item,value
+analysis_version,1.0
+source_file,BDDenemdu_personas_2024_anual.csv
+source_md5,685edeefccb21b07c238024345bf40cf
+R_version,R version 4.5.1 (2025-06-13 ucrt)
+data_table_version,1.17.8
+seed,123
+kmeans_algorithm,Lloyd
+principal_components,14
+variance_retained_pct,80.8676765834847
+chosen_k,4
+best_calinski_harabasz_k,2
+mahalanobis_percentile,99
+mahalanobis_threshold,291.43675443107
+modeled_records,57148
